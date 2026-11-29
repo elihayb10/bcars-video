@@ -112,13 +112,6 @@
    "name": "מיצובישי ספייס סטאר 2021",
    "at": "2026-10-31T17:07:29.434Z"
   },
-  "39629601": {
-   "sig": "cbc168e7ef4e",
-   "file": "39629601-cbc168e7ef4e.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/39629601-cbc168e7ef4e.mp4",
-   "name": "סקודה ראפיד 2018",
-   "at": "2026-11-26T14:20:03.692Z"
-  },
   "48096201": {
    "sig": "14f140beb93a",
    "file": "48096201-14f140beb93a.mp4",
@@ -182,13 +175,6 @@
    "name": "יונדאי טוסון 2019",
    "at": "2026-11-21T12:58:40.889Z"
   },
-  "79959401": {
-   "sig": "ca31d87a4ee6",
-   "file": "79959401-ca31d87a4ee6.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/79959401-ca31d87a4ee6.mp4",
-   "name": "סובארו XV 2019",
-   "at": "2026-10-31T17:07:40.720Z"
-  },
   "80290202": {
    "sig": "510b7fd41f3e",
    "file": "80290202-510b7fd41f3e.mp4",
@@ -197,6 +183,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-11-28T21:51:02.238Z",
- "count": 28
+ "updated": "2026-11-29T13:42:36.131Z",
+ "count": 26
 }
