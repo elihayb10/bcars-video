@@ -21,6 +21,13 @@
    "name": "שברולט אקווינוקס 2017",
    "at": "2026-11-15T12:14:51.444Z"
   },
+  "4151780": {
+   "sig": "83bdc71c65c8",
+   "file": "4151780-83bdc71c65c8.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/4151780-83bdc71c65c8.mp4",
+   "name": "סיאט איביזה 2017",
+   "at": "2026-11-30T16:03:26.137Z"
+  },
   "4898212": {
    "sig": "d6c053f800bd",
    "file": "4898212-d6c053f800bd.mp4",
@@ -48,13 +55,6 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9151332-87c3fabb55fa.mp4",
    "name": "שברולט מאליבו 2015",
    "at": "2026-10-31T17:07:45.488Z"
-  },
-  "11389704": {
-   "sig": "374fec844b6e",
-   "file": "11389704-374fec844b6e.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/11389704-374fec844b6e.mp4",
-   "name": "צ'רי טיגו 7 פרו 2024",
-   "at": "2026-11-26T14:18:13.152Z"
   },
   "18182703": {
    "sig": "b62abb5d9723",
@@ -183,6 +183,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-11-29T13:42:36.131Z",
+ "updated": "2026-11-30T16:03:47.109Z",
  "count": 26
 }

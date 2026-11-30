@@ -87,6 +87,35 @@
    "name": "שברולט אקווינוקס 2017",
    "at": "2026-11-15T12:18:52.495Z"
   },
+  "4151780": {
+   "sig": "185118a3a6c1",
+   "files": [
+    "4151780-185118a3a6c1-01.jpg",
+    "4151780-185118a3a6c1-02.jpg",
+    "4151780-185118a3a6c1-03.jpg",
+    "4151780-185118a3a6c1-04.jpg",
+    "4151780-185118a3a6c1-05.jpg",
+    "4151780-185118a3a6c1-06.jpg",
+    "4151780-185118a3a6c1-07.jpg",
+    "4151780-185118a3a6c1-08.jpg",
+    "4151780-185118a3a6c1-09.jpg",
+    "4151780-185118a3a6c1-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4151780-185118a3a6c1-10.jpg"
+   ],
+   "name": "סיאט איביזה 2017",
+   "at": "2026-11-30T16:03:42.504Z"
+  },
   "4898212": {
    "sig": "b92e95532207",
    "files": [
@@ -231,35 +260,6 @@
    ],
    "name": "שברולט מאליבו 2015",
    "at": "2026-10-31T16:58:30.049Z"
-  },
-  "11389704": {
-   "sig": "207bffa61868",
-   "files": [
-    "11389704-207bffa61868-01.jpg",
-    "11389704-207bffa61868-02.jpg",
-    "11389704-207bffa61868-03.jpg",
-    "11389704-207bffa61868-04.jpg",
-    "11389704-207bffa61868-05.jpg",
-    "11389704-207bffa61868-06.jpg",
-    "11389704-207bffa61868-07.jpg",
-    "11389704-207bffa61868-08.jpg",
-    "11389704-207bffa61868-09.jpg",
-    "11389704-207bffa61868-10.jpg"
-   ],
-   "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11389704-207bffa61868-10.jpg"
-   ],
-   "name": "צ'רי טיגו 7 פרו 2024",
-   "at": "2026-11-26T14:22:22.074Z"
   },
   "12338002": {
    "sig": "490241ff77a6",
@@ -1045,6 +1045,6 @@
    "at": "2026-10-31T16:57:49.639Z"
   }
  },
- "updated": "2026-11-29T13:42:33.850Z",
+ "updated": "2026-11-30T16:03:45.137Z",
  "count": 36
 }
