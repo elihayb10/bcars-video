@@ -1,11 +1,11 @@
 {
  "videos": {
-  "1625730": {
-   "sig": "aa5530f36968",
-   "file": "1625730-aa5530f36968.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/1625730-aa5530f36968.mp4",
-   "name": "סובארו XV 2015",
-   "at": "2026-11-12T13:13:21.030Z"
+  "3143538": {
+   "sig": "27d501f1126d",
+   "file": "3143538-27d501f1126d.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3143538-27d501f1126d.mp4",
+   "name": "סקודה אוקטביה סטיישן 2016",
+   "at": "2026-12-04T05:37:03.316Z"
   },
   "3769780": {
    "sig": "a762e3efb294",
@@ -70,6 +70,13 @@
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
   },
+  "14659201": {
+   "sig": "eff12ad01304",
+   "file": "14659201-eff12ad01304.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14659201-eff12ad01304.mp4",
+   "name": "קיה ספורטאז׳ 2018",
+   "at": "2026-12-04T05:32:11.461Z"
+  },
   "18182703": {
    "sig": "b62abb5d9723",
    "file": "18182703-b62abb5d9723.mp4",
@@ -90,6 +97,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/22639903-dfeb0b859b1a.mp4",
    "name": "פיג'ו 2008 2023",
    "at": "2026-10-31T16:34:47.070Z"
+  },
+  "28957101": {
+   "sig": "16d5f2c0d10a",
+   "file": "28957101-16d5f2c0d10a.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/28957101-16d5f2c0d10a.mp4",
+   "name": "מ.ג'י EHS פלאג־אין 2021",
+   "at": "2026-12-04T05:34:37.702Z"
   },
   "30690001": {
    "sig": "daa68752f7de",
@@ -168,6 +182,13 @@
    "name": "סקודה אוקטביה 2023",
    "at": "2026-11-24T15:13:52.574Z"
   },
+  "66958801": {
+   "sig": "9b6bff6dbca8",
+   "file": "66958801-9b6bff6dbca8.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/66958801-9b6bff6dbca8.mp4",
+   "name": "סיאט ארונה 2019",
+   "at": "2026-12-04T05:39:29.250Z"
+  },
   "67772001": {
    "sig": "6c9034989ef1",
    "file": "67772001-6c9034989ef1.mp4",
@@ -190,6 +211,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-03T04:22:51.226Z",
- "count": 27
+ "updated": "2026-12-04T05:40:05.857Z",
+ "count": 30
 }
