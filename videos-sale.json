@@ -49,6 +49,13 @@
    "name": "יונדאי טוסון 2016",
    "at": "2026-11-02T17:30:12.574Z"
   },
+  "7671386": {
+   "sig": "a45b4d6c40db",
+   "file": "7671386-a45b4d6c40db.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/7671386-a45b4d6c40db.mp4",
+   "name": "טויוטה C-HR היברידי 2017",
+   "at": "2026-12-06T13:53:13.986Z"
+  },
   "9151332": {
    "sig": "87c3fabb55fa",
    "file": "9151332-87c3fabb55fa.mp4",
@@ -175,6 +182,13 @@
    "name": "סקודה אוקטביה 2023",
    "at": "2026-11-24T15:13:52.574Z"
   },
+  "60835603": {
+   "sig": "befad5d5504d",
+   "file": "60835603-befad5d5504d.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/60835603-befad5d5504d.mp4",
+   "name": "סקודה סופרב 2024",
+   "at": "2026-12-06T13:54:46.303Z"
+  },
   "66958801": {
    "sig": "9b6bff6dbca8",
    "file": "66958801-9b6bff6dbca8.mp4",
@@ -204,6 +218,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-05T21:59:34.779Z",
- "count": 29
+ "updated": "2026-12-06T13:55:06.008Z",
+ "count": 31
 }

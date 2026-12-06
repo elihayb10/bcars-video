@@ -203,6 +203,35 @@
    "name": "יונדאי טוסון 2016",
    "at": "2026-11-02T17:30:29.514Z"
   },
+  "7671386": {
+   "sig": "d0d5ed362187",
+   "files": [
+    "7671386-d0d5ed362187-01.jpg",
+    "7671386-d0d5ed362187-02.jpg",
+    "7671386-d0d5ed362187-03.jpg",
+    "7671386-d0d5ed362187-04.jpg",
+    "7671386-d0d5ed362187-05.jpg",
+    "7671386-d0d5ed362187-06.jpg",
+    "7671386-d0d5ed362187-07.jpg",
+    "7671386-d0d5ed362187-08.jpg",
+    "7671386-d0d5ed362187-09.jpg",
+    "7671386-d0d5ed362187-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/7671386-d0d5ed362187-10.jpg"
+   ],
+   "name": "טויוטה C-HR היברידי 2017",
+   "at": "2026-12-06T13:55:02.202Z"
+  },
   "8133553": {
    "sig": "4b6f98f95821",
    "files": [
@@ -899,6 +928,35 @@
    "name": "סקודה אוקטביה 2023",
    "at": "2026-11-24T15:14:14.745Z"
   },
+  "60835603": {
+   "sig": "794291dcc248",
+   "files": [
+    "60835603-794291dcc248-01.jpg",
+    "60835603-794291dcc248-02.jpg",
+    "60835603-794291dcc248-03.jpg",
+    "60835603-794291dcc248-04.jpg",
+    "60835603-794291dcc248-05.jpg",
+    "60835603-794291dcc248-06.jpg",
+    "60835603-794291dcc248-07.jpg",
+    "60835603-794291dcc248-08.jpg",
+    "60835603-794291dcc248-09.jpg",
+    "60835603-794291dcc248-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/60835603-794291dcc248-10.jpg"
+   ],
+   "name": "סקודה סופרב 2024",
+   "at": "2026-12-06T13:54:58.905Z"
+  },
   "66958801": {
    "sig": "ed7b06ea86b4",
    "files": [
@@ -1103,6 +1161,6 @@
    "at": "2026-10-31T16:57:49.639Z"
   }
  },
- "updated": "2026-12-05T21:59:34.028Z",
- "count": 38
+ "updated": "2026-12-06T13:55:05.241Z",
+ "count": 40
 }
