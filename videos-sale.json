@@ -8,11 +8,11 @@
    "at": "2026-12-04T05:37:03.316Z"
   },
   "3971139": {
-   "sig": "7f35e8bcad05",
-   "file": "3971139-7f35e8bcad05.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3971139-7f35e8bcad05.mp4",
+   "sig": "b03fcb4fe495",
+   "file": "3971139-b03fcb4fe495.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3971139-b03fcb4fe495.mp4",
    "name": "שברולט אקווינוקס 2017",
-   "at": "2026-11-15T12:14:51.444Z"
+   "at": "2026-12-07T16:09:35.173Z"
   },
   "4151780": {
    "sig": "83bdc71c65c8",
@@ -20,6 +20,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/4151780-83bdc71c65c8.mp4",
    "name": "סיאט איביזה 2017",
    "at": "2026-11-30T16:03:26.137Z"
+  },
+  "4345538": {
+   "sig": "d695593ec855",
+   "file": "4345538-d695593ec855.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/4345538-d695593ec855.mp4",
+   "name": "סקודה אוקטביה סטיישן 2016",
+   "at": "2026-12-07T16:04:54.355Z"
   },
   "4898212": {
    "sig": "d6c053f800bd",
@@ -140,13 +147,6 @@
    "name": "שברולט ספארק 2019",
    "at": "2026-11-11T21:34:36.510Z"
   },
-  "51844602": {
-   "sig": "079993072b12",
-   "file": "51844602-079993072b12.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/51844602-079993072b12.mp4",
-   "name": "שברולט סילברדו 2022",
-   "at": "2026-11-16T13:10:31.520Z"
-  },
   "51911402": {
    "sig": "1754f109c445",
    "file": "51911402-1754f109c445.mp4",
@@ -197,11 +197,11 @@
    "at": "2026-12-04T05:39:29.250Z"
   },
   "67772001": {
-   "sig": "6c9034989ef1",
-   "file": "67772001-6c9034989ef1.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67772001-6c9034989ef1.mp4",
+   "sig": "6f654e470ac3",
+   "file": "67772001-6f654e470ac3.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67772001-6f654e470ac3.mp4",
    "name": "קיה נירו 2019",
-   "at": "2026-12-03T04:15:11.704Z"
+   "at": "2026-12-07T16:07:08.388Z"
   },
   "77419201": {
    "sig": "1986a49d7d50",
@@ -218,6 +218,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-06T22:06:21.817Z",
+ "updated": "2026-12-07T16:09:59.885Z",
  "count": 31
 }
