@@ -116,35 +116,6 @@
    "name": "סקודה אוקטביה סטיישן 2016",
    "at": "2026-12-07T16:09:51.304Z"
   },
-  "4898212": {
-   "sig": "b92e95532207",
-   "files": [
-    "4898212-b92e95532207-01.jpg",
-    "4898212-b92e95532207-02.jpg",
-    "4898212-b92e95532207-03.jpg",
-    "4898212-b92e95532207-04.jpg",
-    "4898212-b92e95532207-05.jpg",
-    "4898212-b92e95532207-06.jpg",
-    "4898212-b92e95532207-07.jpg",
-    "4898212-b92e95532207-08.jpg",
-    "4898212-b92e95532207-09.jpg",
-    "4898212-b92e95532207-10.jpg"
-   ],
-   "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/4898212-b92e95532207-10.jpg"
-   ],
-   "name": "אאודי Q3 2013",
-   "at": "2026-11-08T11:34:33.310Z"
-  },
   "5375252": {
    "sig": "0b6a9fc376b6",
    "files": [
@@ -376,6 +347,35 @@
    ],
    "name": "סקודה קודיאק 2019",
    "at": "2026-10-30T14:38:57.376Z"
+  },
+  "14634703": {
+   "sig": "051dc67e4bba",
+   "files": [
+    "14634703-051dc67e4bba-01.jpg",
+    "14634703-051dc67e4bba-02.jpg",
+    "14634703-051dc67e4bba-03.jpg",
+    "14634703-051dc67e4bba-04.jpg",
+    "14634703-051dc67e4bba-05.jpg",
+    "14634703-051dc67e4bba-06.jpg",
+    "14634703-051dc67e4bba-07.jpg",
+    "14634703-051dc67e4bba-08.jpg",
+    "14634703-051dc67e4bba-09.jpg",
+    "14634703-051dc67e4bba-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14634703-051dc67e4bba-10.jpg"
+   ],
+   "name": "טויוטה אייגו X 2022",
+   "at": "2026-12-08T15:53:11.753Z"
   },
   "14659201": {
    "sig": "3f0ed8f29a8f",
@@ -1161,6 +1161,6 @@
    "at": "2026-10-31T16:57:49.639Z"
   }
  },
- "updated": "2026-12-07T16:09:58.401Z",
+ "updated": "2026-12-08T15:53:15.342Z",
  "count": 40
 }

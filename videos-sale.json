@@ -28,13 +28,6 @@
    "name": "סקודה אוקטביה סטיישן 2016",
    "at": "2026-12-07T16:04:54.355Z"
   },
-  "4898212": {
-   "sig": "d6c053f800bd",
-   "file": "4898212-d6c053f800bd.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/4898212-d6c053f800bd.mp4",
-   "name": "אאודי Q3 2013",
-   "at": "2026-11-08T11:32:38.047Z"
-  },
   "5375252": {
    "sig": "2adc6a18672d",
    "file": "5375252-2adc6a18672d.mp4",
@@ -76,6 +69,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9229832-ba1f43af74a9.mp4",
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
+  },
+  "14634703": {
+   "sig": "9269b0282769",
+   "file": "14634703-9269b0282769.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14634703-9269b0282769.mp4",
+   "name": "טויוטה אייגו X 2022",
+   "at": "2026-12-08T15:52:52.913Z"
   },
   "14659201": {
    "sig": "eff12ad01304",
@@ -218,6 +218,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-07T16:09:59.885Z",
+ "updated": "2026-12-08T15:53:17.002Z",
  "count": 31
 }
