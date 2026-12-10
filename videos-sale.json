@@ -49,6 +49,13 @@
    "name": "יונדאי טוסון 2016",
    "at": "2026-11-02T17:30:12.574Z"
   },
+  "7034353": {
+   "sig": "a73ffab45bcb",
+   "file": "7034353-a73ffab45bcb.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/7034353-a73ffab45bcb.mp4",
+   "name": "פולקסווגן טיגואן 2014",
+   "at": "2026-12-10T20:07:35.844Z"
+  },
   "7671386": {
    "sig": "a45b4d6c40db",
    "file": "7671386-a45b4d6c40db.mp4",
@@ -133,13 +140,6 @@
    "name": "סוזוקי בלנו 2020",
    "at": "2026-11-16T13:07:33.719Z"
   },
-  "36558402": {
-   "sig": "03f08942e18f",
-   "file": "36558402-03f08942e18f.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/36558402-03f08942e18f.mp4",
-   "name": "מיצובישי ספייס סטאר 2021",
-   "at": "2026-10-31T17:07:29.434Z"
-  },
   "48096201": {
    "sig": "14f140beb93a",
    "file": "48096201-14f140beb93a.mp4",
@@ -175,6 +175,13 @@
    "name": "סקודה אוקטביה 2023",
    "at": "2026-11-19T13:57:18.371Z"
   },
+  "58946603": {
+   "sig": "07b6222916f0",
+   "file": "58946603-07b6222916f0.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/58946603-07b6222916f0.mp4",
+   "name": "גילי גיאומטרי C 2023",
+   "at": "2026-12-10T20:05:11.735Z"
+  },
   "60556503": {
    "sig": "a022b5388c93",
    "file": "60556503-a022b5388c93.mp4",
@@ -197,11 +204,11 @@
    "at": "2026-12-04T05:39:29.250Z"
   },
   "67772001": {
-   "sig": "6f654e470ac3",
-   "file": "67772001-6f654e470ac3.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67772001-6f654e470ac3.mp4",
+   "sig": "120598c1b6a4",
+   "file": "67772001-120598c1b6a4.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67772001-120598c1b6a4.mp4",
    "name": "קיה נירו 2019",
-   "at": "2026-12-07T16:07:08.388Z"
+   "at": "2026-12-10T20:10:06.837Z"
   },
   "77419201": {
    "sig": "1986a49d7d50",
@@ -218,6 +225,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-09T18:17:39.851Z",
- "count": 31
+ "updated": "2026-12-10T20:10:28.014Z",
+ "count": 32
 }
