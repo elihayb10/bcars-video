@@ -145,35 +145,6 @@
    "name": "טויוטה אוונסיס 2013",
    "at": "2026-12-01T23:01:56.828Z"
   },
-  "5696581": {
-   "sig": "691004836085",
-   "files": [
-    "5696581-691004836085-01.jpg",
-    "5696581-691004836085-02.jpg",
-    "5696581-691004836085-03.jpg",
-    "5696581-691004836085-04.jpg",
-    "5696581-691004836085-05.jpg",
-    "5696581-691004836085-06.jpg",
-    "5696581-691004836085-07.jpg",
-    "5696581-691004836085-08.jpg",
-    "5696581-691004836085-09.jpg",
-    "5696581-691004836085-10.jpg"
-   ],
-   "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/5696581-691004836085-10.jpg"
-   ],
-   "name": "מיצובישי אטראז׳ 2017",
-   "at": "2026-12-03T04:22:41.318Z"
-  },
   "6751539": {
    "sig": "ad20e1ba91ef",
    "files": [
@@ -841,35 +812,6 @@
    "name": "יונדאי טוסון 2021",
    "at": "2026-10-30T14:38:57.634Z"
   },
-  "56547702": {
-   "sig": "77505c31ba77",
-   "files": [
-    "56547702-77505c31ba77-01.jpg",
-    "56547702-77505c31ba77-02.jpg",
-    "56547702-77505c31ba77-03.jpg",
-    "56547702-77505c31ba77-04.jpg",
-    "56547702-77505c31ba77-05.jpg",
-    "56547702-77505c31ba77-06.jpg",
-    "56547702-77505c31ba77-07.jpg",
-    "56547702-77505c31ba77-08.jpg",
-    "56547702-77505c31ba77-09.jpg",
-    "56547702-77505c31ba77-10.jpg"
-   ],
-   "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/56547702-77505c31ba77-10.jpg"
-   ],
-   "name": "יונדאי i20 2021",
-   "at": "2026-12-01T23:02:00.634Z"
-  },
   "58681703": {
    "sig": "7e3c1e1c1563",
    "files": [
@@ -1190,6 +1132,6 @@
    "at": "2026-10-31T16:57:49.639Z"
   }
  },
- "updated": "2026-12-10T20:10:26.286Z",
- "count": 41
+ "updated": "2026-12-11T21:17:50.975Z",
+ "count": 39
 }
