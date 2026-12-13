@@ -1,5 +1,12 @@
 {
  "videos": {
+  "1763085": {
+   "sig": "985a1a862d66",
+   "file": "1763085-985a1a862d66.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/1763085-985a1a862d66.mp4",
+   "name": "קיה סיד 2017",
+   "at": "2026-12-13T19:29:56.720Z"
+  },
   "3143538": {
    "sig": "27d501f1126d",
    "file": "3143538-27d501f1126d.mp4",
@@ -162,11 +169,11 @@
    "at": "2026-11-19T13:57:18.371Z"
   },
   "58946603": {
-   "sig": "07b6222916f0",
-   "file": "58946603-07b6222916f0.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/58946603-07b6222916f0.mp4",
+   "sig": "e4e3f5244371",
+   "file": "58946603-e4e3f5244371.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/58946603-e4e3f5244371.mp4",
    "name": "גילי גיאומטרי C 2023",
-   "at": "2026-12-10T20:05:11.735Z"
+   "at": "2026-12-13T19:31:56.031Z"
   },
   "60556503": {
    "sig": "a022b5388c93",
@@ -196,6 +203,13 @@
    "name": "קיה נירו 2019",
    "at": "2026-12-10T20:10:06.837Z"
   },
+  "68663503": {
+   "sig": "52e3ac5e54c7",
+   "file": "68663503-52e3ac5e54c7.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/68663503-52e3ac5e54c7.mp4",
+   "name": "קיה ספורטאז׳ 2024",
+   "at": "2026-12-13T19:33:49.414Z"
+  },
   "77419201": {
    "sig": "1986a49d7d50",
    "file": "77419201-1986a49d7d50.mp4",
@@ -209,8 +223,15 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/80290202-510b7fd41f3e.mp4",
    "name": "קאדילאק XT4 2022",
    "at": "2026-10-30T14:07:26.793Z"
+  },
+  "89241201": {
+   "sig": "1050e44fc741",
+   "file": "89241201-1050e44fc741.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/89241201-1050e44fc741.mp4",
+   "name": "טויוטה RAV 4 היברידי 2019",
+   "at": "2026-12-13T19:28:03.629Z"
   }
  },
- "updated": "2026-12-12T19:59:08.171Z",
- "count": 30
+ "updated": "2026-12-13T19:34:11.829Z",
+ "count": 33
 }
