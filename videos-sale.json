@@ -1,25 +1,11 @@
 {
  "videos": {
-  "1763085": {
-   "sig": "985a1a862d66",
-   "file": "1763085-985a1a862d66.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/1763085-985a1a862d66.mp4",
-   "name": "קיה סיד 2017",
-   "at": "2026-12-13T19:29:56.720Z"
-  },
   "3143538": {
    "sig": "27d501f1126d",
    "file": "3143538-27d501f1126d.mp4",
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3143538-27d501f1126d.mp4",
    "name": "סקודה אוקטביה סטיישן 2016",
    "at": "2026-12-04T05:37:03.316Z"
-  },
-  "3971139": {
-   "sig": "b03fcb4fe495",
-   "file": "3971139-b03fcb4fe495.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3971139-b03fcb4fe495.mp4",
-   "name": "שברולט אקווינוקס 2017",
-   "at": "2026-12-07T16:09:35.173Z"
   },
   "4151780": {
    "sig": "83bdc71c65c8",
@@ -34,13 +20,6 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/4345538-d695593ec855.mp4",
    "name": "סקודה אוקטביה סטיישן 2016",
    "at": "2026-12-07T16:04:54.355Z"
-  },
-  "5375252": {
-   "sig": "2adc6a18672d",
-   "file": "5375252-2adc6a18672d.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/5375252-2adc6a18672d.mp4",
-   "name": "טויוטה אוונסיס 2013",
-   "at": "2026-12-03T04:18:43.053Z"
   },
   "6751539": {
    "sig": "507b68546ad6",
@@ -76,13 +55,6 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9229832-ba1f43af74a9.mp4",
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
-  },
-  "14634703": {
-   "sig": "9269b0282769",
-   "file": "14634703-9269b0282769.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14634703-9269b0282769.mp4",
-   "name": "טויוטה אייגו X 2022",
-   "at": "2026-12-08T15:52:52.913Z"
   },
   "14659201": {
    "sig": "eff12ad01304",
@@ -169,11 +141,11 @@
    "at": "2026-11-19T13:57:18.371Z"
   },
   "58946603": {
-   "sig": "e4e3f5244371",
-   "file": "58946603-e4e3f5244371.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/58946603-e4e3f5244371.mp4",
+   "sig": "be363b7057bb",
+   "file": "58946603-be363b7057bb.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/58946603-be363b7057bb.mp4",
    "name": "גילי גיאומטרי C 2023",
-   "at": "2026-12-13T19:31:56.031Z"
+   "at": "2026-12-14T21:40:13.196Z"
   },
   "60556503": {
    "sig": "a022b5388c93",
@@ -196,6 +168,13 @@
    "name": "סיאט ארונה 2019",
    "at": "2026-12-04T05:39:29.250Z"
   },
+  "67200802": {
+   "sig": "02d3ee1349b9",
+   "file": "67200802-02d3ee1349b9.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67200802-02d3ee1349b9.mp4",
+   "name": "טסלה מודל 3 2021",
+   "at": "2026-12-14T21:29:59.121Z"
+  },
   "67772001": {
    "sig": "120598c1b6a4",
    "file": "67772001-120598c1b6a4.mp4",
@@ -217,6 +196,13 @@
    "name": "יונדאי טוסון 2019",
    "at": "2026-11-21T12:58:40.889Z"
   },
+  "78700703": {
+   "sig": "1f7c7ab7b989",
+   "file": "78700703-1f7c7ab7b989.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/78700703-1f7c7ab7b989.mp4",
+   "name": "יונדאי אלנטרה היברידי 2024",
+   "at": "2026-12-14T21:32:34.706Z"
+  },
   "80290202": {
    "sig": "510b7fd41f3e",
    "file": "80290202-510b7fd41f3e.mp4",
@@ -224,14 +210,28 @@
    "name": "קאדילאק XT4 2022",
    "at": "2026-10-30T14:07:26.793Z"
   },
+  "80511101": {
+   "sig": "24652bc918a4",
+   "file": "80511101-24652bc918a4.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/80511101-24652bc918a4.mp4",
+   "name": "טויוטה קורולה סטיישן היברידי 2019",
+   "at": "2026-12-14T21:42:37.489Z"
+  },
+  "88375501": {
+   "sig": "9ee280d7a8e8",
+   "file": "88375501-9ee280d7a8e8.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/88375501-9ee280d7a8e8.mp4",
+   "name": "יונדאי איוניק היברידי 2020",
+   "at": "2026-12-14T21:35:07.792Z"
+  },
   "89241201": {
-   "sig": "1050e44fc741",
-   "file": "89241201-1050e44fc741.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/89241201-1050e44fc741.mp4",
+   "sig": "339412e50283",
+   "file": "89241201-339412e50283.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/89241201-339412e50283.mp4",
    "name": "טויוטה RAV 4 היברידי 2019",
-   "at": "2026-12-13T19:28:03.629Z"
+   "at": "2026-12-14T21:37:39.914Z"
   }
  },
- "updated": "2026-12-13T19:34:11.829Z",
+ "updated": "2026-12-14T21:43:23.597Z",
  "count": 33
 }
