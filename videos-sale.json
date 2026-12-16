@@ -29,11 +29,11 @@
    "at": "2026-11-02T17:30:12.574Z"
   },
   "7671386": {
-   "sig": "a45b4d6c40db",
-   "file": "7671386-a45b4d6c40db.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/7671386-a45b4d6c40db.mp4",
+   "sig": "85b50c1a4133",
+   "file": "7671386-85b50c1a4133.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/7671386-85b50c1a4133.mp4",
    "name": "טויוטה C-HR היברידי 2017",
-   "at": "2026-12-06T13:53:13.986Z"
+   "at": "2026-12-16T15:40:16.675Z"
   },
   "9151332": {
    "sig": "87c3fabb55fa",
@@ -48,6 +48,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9229832-ba1f43af74a9.mp4",
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
+  },
+  "14633503": {
+   "sig": "35e9937767d3",
+   "file": "14633503-35e9937767d3.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14633503-35e9937767d3.mp4",
+   "name": "טויוטה אייגו X 2022",
+   "at": "2026-12-16T15:36:43.398Z"
   },
   "14659201": {
    "sig": "eff12ad01304",
@@ -76,6 +83,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/22639903-dfeb0b859b1a.mp4",
    "name": "פיג'ו 2008 2023",
    "at": "2026-10-31T16:34:47.070Z"
+  },
+  "28163203": {
+   "sig": "e50ec7274379",
+   "file": "28163203-e50ec7274379.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/28163203-e50ec7274379.mp4",
+   "name": "מזדה 6 2022",
+   "at": "2026-12-16T15:38:30.864Z"
   },
   "28957101": {
    "sig": "16d5f2c0d10a",
@@ -225,6 +239,6 @@
    "at": "2026-12-14T21:37:39.914Z"
   }
  },
- "updated": "2026-12-16T00:40:04.697Z",
- "count": 32
+ "updated": "2026-12-16T15:40:37.753Z",
+ "count": 34
 }
