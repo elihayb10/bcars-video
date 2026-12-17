@@ -203,6 +203,35 @@
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:22:45.297Z"
   },
+  "9443239": {
+   "sig": "90c37fb3dda6",
+   "files": [
+    "9443239-90c37fb3dda6-01.jpg",
+    "9443239-90c37fb3dda6-02.jpg",
+    "9443239-90c37fb3dda6-03.jpg",
+    "9443239-90c37fb3dda6-04.jpg",
+    "9443239-90c37fb3dda6-05.jpg",
+    "9443239-90c37fb3dda6-06.jpg",
+    "9443239-90c37fb3dda6-07.jpg",
+    "9443239-90c37fb3dda6-08.jpg",
+    "9443239-90c37fb3dda6-09.jpg",
+    "9443239-90c37fb3dda6-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/9443239-90c37fb3dda6-10.jpg"
+   ],
+   "name": "מיצובישי אאוטלנדר 2017",
+   "at": "2026-12-17T19:17:25.497Z"
+  },
   "12338002": {
    "sig": "490241ff77a6",
    "files": [
@@ -405,6 +434,35 @@
    ],
    "name": "פיג'ו 3008 2023",
    "at": "2026-10-30T14:38:57.402Z"
+  },
+  "24955103": {
+   "sig": "a2cd4f131215",
+   "files": [
+    "24955103-a2cd4f131215-01.jpg",
+    "24955103-a2cd4f131215-02.jpg",
+    "24955103-a2cd4f131215-03.jpg",
+    "24955103-a2cd4f131215-04.jpg",
+    "24955103-a2cd4f131215-05.jpg",
+    "24955103-a2cd4f131215-06.jpg",
+    "24955103-a2cd4f131215-07.jpg",
+    "24955103-a2cd4f131215-08.jpg",
+    "24955103-a2cd4f131215-09.jpg",
+    "24955103-a2cd4f131215-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/24955103-a2cd4f131215-10.jpg"
+   ],
+   "name": "יונדאי אלנטרה היברידי 2023",
+   "at": "2026-12-17T19:17:22.299Z"
   },
   "25457002": {
    "sig": "a789ee7370b1",
@@ -1219,6 +1277,6 @@
    "at": "2026-12-14T21:43:15.938Z"
   }
  },
- "updated": "2026-12-17T11:12:28.091Z",
- "count": 42
+ "updated": "2026-12-17T19:17:28.553Z",
+ "count": 44
 }
