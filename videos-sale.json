@@ -91,13 +91,6 @@
    "name": "מזדה 6 2022",
    "at": "2026-12-16T15:38:30.864Z"
   },
-  "28957101": {
-   "sig": "16d5f2c0d10a",
-   "file": "28957101-16d5f2c0d10a.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/28957101-16d5f2c0d10a.mp4",
-   "name": "מ.ג'י EHS פלאג־אין 2021",
-   "at": "2026-12-04T05:34:37.702Z"
-  },
   "30690001": {
    "sig": "daa68752f7de",
    "file": "30690001-daa68752f7de.mp4",
@@ -125,6 +118,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/48096201-14f140beb93a.mp4",
    "name": "שברולט ספארק 2019",
    "at": "2026-11-11T21:34:36.510Z"
+  },
+  "49961703": {
+   "sig": "503c580d418f",
+   "file": "49961703-503c580d418f.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/49961703-503c580d418f.mp4",
+   "name": "סובארו XV 2023",
+   "at": "2026-12-21T22:15:25.028Z"
   },
   "51911402": {
    "sig": "1754f109c445",
@@ -167,6 +167,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/60835603-befad5d5504d.mp4",
    "name": "סקודה סופרב 2024",
    "at": "2026-12-06T13:54:46.303Z"
+  },
+  "62408501": {
+   "sig": "ba928c8123fa",
+   "file": "62408501-ba928c8123fa.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/62408501-ba928c8123fa.mp4",
+   "name": "סובארו XV 2019",
+   "at": "2026-12-21T22:17:44.650Z"
   },
   "66958801": {
    "sig": "9b6bff6dbca8",
@@ -217,13 +224,6 @@
    "name": "קאדילאק XT4 2022",
    "at": "2026-10-30T14:07:26.793Z"
   },
-  "80511101": {
-   "sig": "bdc4a1b53c46",
-   "file": "80511101-bdc4a1b53c46.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/80511101-bdc4a1b53c46.mp4",
-   "name": "טויוטה קורולה סטיישן היברידי 2019",
-   "at": "2026-12-19T10:18:09.072Z"
-  },
   "88375501": {
    "sig": "9ee280d7a8e8",
    "file": "88375501-9ee280d7a8e8.mp4",
@@ -232,6 +232,6 @@
    "at": "2026-12-14T21:35:07.792Z"
   }
  },
- "updated": "2026-12-20T18:44:39.812Z",
+ "updated": "2026-12-21T22:18:04.337Z",
  "count": 33
 }
