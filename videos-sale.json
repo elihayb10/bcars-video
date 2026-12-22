@@ -28,13 +28,6 @@
    "name": "יונדאי טוסון 2016",
    "at": "2026-11-02T17:30:12.574Z"
   },
-  "7671386": {
-   "sig": "85b50c1a4133",
-   "file": "7671386-85b50c1a4133.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/7671386-85b50c1a4133.mp4",
-   "name": "טויוטה C-HR היברידי 2017",
-   "at": "2026-12-16T15:40:16.675Z"
-  },
   "9151332": {
    "sig": "87c3fabb55fa",
    "file": "9151332-87c3fabb55fa.mp4",
@@ -92,11 +85,11 @@
    "at": "2026-12-16T15:38:30.864Z"
   },
   "30690001": {
-   "sig": "daa68752f7de",
-   "file": "30690001-daa68752f7de.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/30690001-daa68752f7de.mp4",
+   "sig": "0a9fc75228b2",
+   "file": "30690001-0a9fc75228b2.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/30690001-0a9fc75228b2.mp4",
    "name": "מזדה 2 2018",
-   "at": "2026-10-31T17:07:26.988Z"
+   "at": "2026-12-22T20:36:37.669Z"
   },
   "32247403": {
    "sig": "fda9fe6deb6a",
@@ -125,13 +118,6 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/49961703-503c580d418f.mp4",
    "name": "סובארו XV 2023",
    "at": "2026-12-21T22:15:25.028Z"
-  },
-  "51911402": {
-   "sig": "1754f109c445",
-   "file": "51911402-1754f109c445.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/51911402-1754f109c445.mp4",
-   "name": "קאדילאק XT5 2022",
-   "at": "2026-10-30T14:07:22.039Z"
   },
   "54247703": {
    "sig": "fbc39a770b7e",
@@ -183,11 +169,11 @@
    "at": "2026-12-04T05:39:29.250Z"
   },
   "67200802": {
-   "sig": "02d3ee1349b9",
-   "file": "67200802-02d3ee1349b9.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67200802-02d3ee1349b9.mp4",
+   "sig": "57614c98cf01",
+   "file": "67200802-57614c98cf01.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/67200802-57614c98cf01.mp4",
    "name": "טסלה מודל 3 2021",
-   "at": "2026-12-14T21:29:59.121Z"
+   "at": "2026-12-22T20:34:17.279Z"
   },
   "67772001": {
    "sig": "120598c1b6a4",
@@ -203,12 +189,19 @@
    "name": "קיה ספורטאז׳ 2024",
    "at": "2026-12-13T19:33:49.414Z"
   },
+  "75304101": {
+   "sig": "452e518c02a4",
+   "file": "75304101-452e518c02a4.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/75304101-452e518c02a4.mp4",
+   "name": "סוזוקי באלנו 2019",
+   "at": "2026-12-22T20:32:18.886Z"
+  },
   "77419201": {
-   "sig": "1986a49d7d50",
-   "file": "77419201-1986a49d7d50.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/77419201-1986a49d7d50.mp4",
+   "sig": "a98aa78dd627",
+   "file": "77419201-a98aa78dd627.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/77419201-a98aa78dd627.mp4",
    "name": "יונדאי טוסון 2019",
-   "at": "2026-11-21T12:58:40.889Z"
+   "at": "2026-12-22T20:38:51.279Z"
   },
   "78700703": {
    "sig": "1f7c7ab7b989",
@@ -232,6 +225,6 @@
    "at": "2026-12-14T21:35:07.792Z"
   }
  },
- "updated": "2026-12-21T22:18:04.337Z",
- "count": 33
+ "updated": "2026-12-22T20:39:20.693Z",
+ "count": 32
 }
