@@ -42,6 +42,13 @@
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
   },
+  "13455902": {
+   "sig": "5f7b86146220",
+   "file": "13455902-5f7b86146220.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/13455902-5f7b86146220.mp4",
+   "name": "סיאט ארונה 2020",
+   "at": "2026-12-23T11:49:14.936Z"
+  },
   "14659201": {
    "sig": "eff12ad01304",
    "file": "14659201-eff12ad01304.mp4",
@@ -118,6 +125,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/49961703-503c580d418f.mp4",
    "name": "סובארו XV 2023",
    "at": "2026-12-21T22:15:25.028Z"
+  },
+  "53417402": {
+   "sig": "619369e7b3a6",
+   "file": "53417402-619369e7b3a6.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/53417402-619369e7b3a6.mp4",
+   "name": "רנו מגאן 2021",
+   "at": "2026-12-23T11:51:35.902Z"
   },
   "54247703": {
    "sig": "fbc39a770b7e",
@@ -216,15 +230,8 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/80290202-510b7fd41f3e.mp4",
    "name": "קאדילאק XT4 2022",
    "at": "2026-10-30T14:07:26.793Z"
-  },
-  "88375501": {
-   "sig": "9ee280d7a8e8",
-   "file": "88375501-9ee280d7a8e8.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/88375501-9ee280d7a8e8.mp4",
-   "name": "יונדאי איוניק היברידי 2020",
-   "at": "2026-12-14T21:35:07.792Z"
   }
  },
- "updated": "2026-12-22T20:39:20.693Z",
- "count": 32
+ "updated": "2026-12-23T11:52:08.798Z",
+ "count": 33
 }
