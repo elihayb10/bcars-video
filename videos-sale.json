@@ -7,6 +7,13 @@
    "name": "סקודה אוקטביה סטיישן 2016",
    "at": "2026-12-04T05:37:03.316Z"
   },
+  "3227576": {
+   "sig": "b7b8b9fe668e",
+   "file": "3227576-b7b8b9fe668e.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3227576-b7b8b9fe668e.mp4",
+   "name": "מרצדס E 250CGI 2012",
+   "at": "2026-12-24T20:14:44.309Z"
+  },
   "4151780": {
    "sig": "83bdc71c65c8",
    "file": "4151780-83bdc71c65c8.mp4",
@@ -63,13 +70,6 @@
    "name": "סקודה סקאלה 2022",
    "at": "2026-11-05T12:44:20.410Z"
   },
-  "18781602": {
-   "sig": "b30a702bf137",
-   "file": "18781602-b30a702bf137.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/18781602-b30a702bf137.mp4",
-   "name": "קיה ספורטאז׳ 2020",
-   "at": "2026-12-03T04:22:13.643Z"
-  },
   "22639903": {
    "sig": "dfeb0b859b1a",
    "file": "22639903-dfeb0b859b1a.mp4",
@@ -83,6 +83,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/24955103-195cca8d4be9.mp4",
    "name": "יונדאי אלנטרה היברידי 2023",
    "at": "2026-12-23T20:09:54.497Z"
+  },
+  "25290101": {
+   "sig": "be7d62d2b9a3",
+   "file": "25290101-be7d62d2b9a3.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/25290101-be7d62d2b9a3.mp4",
+   "name": "קאדילאק XT5 2018",
+   "at": "2026-12-24T20:13:12.442Z"
   },
   "28163203": {
    "sig": "e50ec7274379",
@@ -232,6 +239,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-24T11:53:01.213Z",
- "count": 33
+ "updated": "2026-12-24T20:15:12.325Z",
+ "count": 34
 }
