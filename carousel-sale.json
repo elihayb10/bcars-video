@@ -30,31 +30,31 @@
    "at": "2026-12-04T05:39:56.780Z"
   },
   "3227576": {
-   "sig": "3c3e7f5c6648",
+   "sig": "730b96a92186",
    "files": [
-    "3227576-3c3e7f5c6648-01.jpg",
-    "3227576-3c3e7f5c6648-02.jpg",
-    "3227576-3c3e7f5c6648-03.jpg",
-    "3227576-3c3e7f5c6648-04.jpg",
-    "3227576-3c3e7f5c6648-05.jpg",
-    "3227576-3c3e7f5c6648-06.jpg",
-    "3227576-3c3e7f5c6648-07.jpg",
-    "3227576-3c3e7f5c6648-08.jpg",
-    "3227576-3c3e7f5c6648-09.jpg"
+    "3227576-730b96a92186-01.jpg",
+    "3227576-730b96a92186-02.jpg",
+    "3227576-730b96a92186-03.jpg",
+    "3227576-730b96a92186-04.jpg",
+    "3227576-730b96a92186-05.jpg",
+    "3227576-730b96a92186-06.jpg",
+    "3227576-730b96a92186-07.jpg",
+    "3227576-730b96a92186-08.jpg",
+    "3227576-730b96a92186-09.jpg"
    ],
    "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-3c3e7f5c6648-09.jpg"
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/3227576-730b96a92186-09.jpg"
    ],
    "name": "מרצדס E 250CGI 2012",
-   "at": "2026-12-24T20:15:06.860Z"
+   "at": "2026-12-25T20:11:48.649Z"
   },
   "4151780": {
    "sig": "185118a3a6c1",
@@ -201,6 +201,31 @@
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:22:45.297Z"
   },
+  "11434905": {
+   "sig": "2c7f8fbab762",
+   "files": [
+    "11434905-2c7f8fbab762-01.jpg",
+    "11434905-2c7f8fbab762-02.jpg",
+    "11434905-2c7f8fbab762-03.jpg",
+    "11434905-2c7f8fbab762-04.jpg",
+    "11434905-2c7f8fbab762-05.jpg",
+    "11434905-2c7f8fbab762-06.jpg",
+    "11434905-2c7f8fbab762-07.jpg",
+    "11434905-2c7f8fbab762-08.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/11434905-2c7f8fbab762-08.jpg"
+   ],
+   "name": "טויוטה יאריס קרוס 2027",
+   "at": "2026-12-25T20:11:42.195Z"
+  },
   "12338002": {
    "sig": "490241ff77a6",
    "files": [
@@ -258,35 +283,6 @@
    ],
    "name": "סיאט ארונה 2020",
    "at": "2026-12-23T11:51:58.644Z"
-  },
-  "14659201": {
-   "sig": "3f0ed8f29a8f",
-   "files": [
-    "14659201-3f0ed8f29a8f-01.jpg",
-    "14659201-3f0ed8f29a8f-02.jpg",
-    "14659201-3f0ed8f29a8f-03.jpg",
-    "14659201-3f0ed8f29a8f-04.jpg",
-    "14659201-3f0ed8f29a8f-05.jpg",
-    "14659201-3f0ed8f29a8f-06.jpg",
-    "14659201-3f0ed8f29a8f-07.jpg",
-    "14659201-3f0ed8f29a8f-08.jpg",
-    "14659201-3f0ed8f29a8f-09.jpg",
-    "14659201-3f0ed8f29a8f-10.jpg"
-   ],
-   "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/14659201-3f0ed8f29a8f-10.jpg"
-   ],
-   "name": "קיה ספורטאז׳ 2018",
-   "at": "2026-12-04T05:39:49.792Z"
   },
   "18182703": {
    "sig": "e5a5f3784f70",
@@ -405,33 +401,33 @@
    "at": "2026-12-23T20:14:47.542Z"
   },
   "25290101": {
-   "sig": "b1d7c4407e40",
+   "sig": "70b8a5d7685c",
    "files": [
-    "25290101-b1d7c4407e40-01.jpg",
-    "25290101-b1d7c4407e40-02.jpg",
-    "25290101-b1d7c4407e40-03.jpg",
-    "25290101-b1d7c4407e40-04.jpg",
-    "25290101-b1d7c4407e40-05.jpg",
-    "25290101-b1d7c4407e40-06.jpg",
-    "25290101-b1d7c4407e40-07.jpg",
-    "25290101-b1d7c4407e40-08.jpg",
-    "25290101-b1d7c4407e40-09.jpg",
-    "25290101-b1d7c4407e40-10.jpg"
+    "25290101-70b8a5d7685c-01.jpg",
+    "25290101-70b8a5d7685c-02.jpg",
+    "25290101-70b8a5d7685c-03.jpg",
+    "25290101-70b8a5d7685c-04.jpg",
+    "25290101-70b8a5d7685c-05.jpg",
+    "25290101-70b8a5d7685c-06.jpg",
+    "25290101-70b8a5d7685c-07.jpg",
+    "25290101-70b8a5d7685c-08.jpg",
+    "25290101-70b8a5d7685c-09.jpg",
+    "25290101-70b8a5d7685c-10.jpg"
    ],
    "urls": [
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-01.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-02.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-03.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-04.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-05.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-06.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-07.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-08.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-09.jpg",
-    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-b1d7c4407e40-10.jpg"
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/25290101-70b8a5d7685c-10.jpg"
    ],
    "name": "קאדילאק XT5 2018",
-   "at": "2026-12-24T20:15:03.731Z"
+   "at": "2026-12-25T20:11:45.499Z"
   },
   "25457002": {
    "sig": "a789ee7370b1",
@@ -577,6 +573,35 @@
    ],
    "name": "סוזוקי בלנו 2020",
    "at": "2026-11-16T13:13:27.205Z"
+  },
+  "42748302": {
+   "sig": "c003adf7095b",
+   "files": [
+    "42748302-c003adf7095b-01.jpg",
+    "42748302-c003adf7095b-02.jpg",
+    "42748302-c003adf7095b-03.jpg",
+    "42748302-c003adf7095b-04.jpg",
+    "42748302-c003adf7095b-05.jpg",
+    "42748302-c003adf7095b-06.jpg",
+    "42748302-c003adf7095b-07.jpg",
+    "42748302-c003adf7095b-08.jpg",
+    "42748302-c003adf7095b-09.jpg",
+    "42748302-c003adf7095b-10.jpg"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-01.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-02.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-03.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-04.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-05.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-06.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-07.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-08.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-09.jpg",
+    "https://raw.githubusercontent.com/elihayb10/bcars-video/cards/42748302-c003adf7095b-10.jpg"
+   ],
+   "name": "מזדה 3 2021",
+   "at": "2026-12-25T20:11:51.843Z"
   },
   "46653902": {
    "sig": "2d5264d51796",
@@ -1217,6 +1242,6 @@
    "at": "2026-10-31T16:57:49.639Z"
   }
  },
- "updated": "2026-12-24T20:15:10.705Z",
- "count": 42
+ "updated": "2026-12-25T20:11:55.287Z",
+ "count": 43
 }

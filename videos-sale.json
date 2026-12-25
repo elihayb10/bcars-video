@@ -8,11 +8,11 @@
    "at": "2026-12-04T05:37:03.316Z"
   },
   "3227576": {
-   "sig": "b7b8b9fe668e",
-   "file": "3227576-b7b8b9fe668e.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3227576-b7b8b9fe668e.mp4",
+   "sig": "d891bc1b5230",
+   "file": "3227576-d891bc1b5230.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/3227576-d891bc1b5230.mp4",
    "name": "מרצדס E 250CGI 2012",
-   "at": "2026-12-24T20:14:44.309Z"
+   "at": "2026-12-25T20:09:08.325Z"
   },
   "4151780": {
    "sig": "83bdc71c65c8",
@@ -49,19 +49,19 @@
    "name": "שברולט טראקס 2015",
    "at": "2026-12-03T04:16:52.782Z"
   },
+  "11434905": {
+   "sig": "69fd364ebcb4",
+   "file": "11434905-69fd364ebcb4.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/11434905-69fd364ebcb4.mp4",
+   "name": "טויוטה יאריס קרוס 2027",
+   "at": "2026-12-25T20:04:43.505Z"
+  },
   "13455902": {
    "sig": "5f7b86146220",
    "file": "13455902-5f7b86146220.mp4",
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/13455902-5f7b86146220.mp4",
    "name": "סיאט ארונה 2020",
    "at": "2026-12-23T11:49:14.936Z"
-  },
-  "14659201": {
-   "sig": "eff12ad01304",
-   "file": "14659201-eff12ad01304.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14659201-eff12ad01304.mp4",
-   "name": "קיה ספורטאז׳ 2018",
-   "at": "2026-12-04T05:32:11.461Z"
   },
   "18182703": {
    "sig": "b62abb5d9723",
@@ -85,11 +85,11 @@
    "at": "2026-12-23T20:09:54.497Z"
   },
   "25290101": {
-   "sig": "be7d62d2b9a3",
-   "file": "25290101-be7d62d2b9a3.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/25290101-be7d62d2b9a3.mp4",
+   "sig": "43edc2535f2a",
+   "file": "25290101-43edc2535f2a.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/25290101-43edc2535f2a.mp4",
    "name": "קאדילאק XT5 2018",
-   "at": "2026-12-24T20:13:12.442Z"
+   "at": "2026-12-25T20:07:04.098Z"
   },
   "28163203": {
    "sig": "e50ec7274379",
@@ -118,6 +118,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/33415902-b2e3b34ff051.mp4",
    "name": "סוזוקי בלנו 2020",
    "at": "2026-11-16T13:07:33.719Z"
+  },
+  "42748302": {
+   "sig": "b4fa78690d94",
+   "file": "42748302-b4fa78690d94.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/42748302-b4fa78690d94.mp4",
+   "name": "מזדה 3 2021",
+   "at": "2026-12-25T20:11:22.607Z"
   },
   "48096201": {
    "sig": "14f140beb93a",
@@ -239,6 +246,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-24T20:15:12.325Z",
- "count": 34
+ "updated": "2026-12-25T20:11:57.112Z",
+ "count": 35
 }
