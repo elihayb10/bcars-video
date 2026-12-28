@@ -36,11 +36,11 @@
    "at": "2026-11-02T17:30:12.574Z"
   },
   "8321480": {
-   "sig": "6f1ad823200f",
-   "file": "8321480-6f1ad823200f.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/8321480-6f1ad823200f.mp4",
+   "sig": "617c7b81d062",
+   "file": "8321480-617c7b81d062.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/8321480-617c7b81d062.mp4",
    "name": "קרייזלר דודג ראם 2017",
-   "at": "2026-12-27T19:05:03.142Z"
+   "at": "2026-12-28T13:41:45.159Z"
   },
   "9151332": {
    "sig": "87c3fabb55fa",
@@ -125,6 +125,13 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/33415902-b2e3b34ff051.mp4",
    "name": "סוזוקי בלנו 2020",
    "at": "2026-11-16T13:07:33.719Z"
+  },
+  "34515202": {
+   "sig": "703209cf72fa",
+   "file": "34515202-703209cf72fa.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/34515202-703209cf72fa.mp4",
+   "name": "הונדה ג׳אז 2020",
+   "at": "2026-12-28T13:39:39.681Z"
   },
   "42748302": {
    "sig": "b4fa78690d94",
@@ -253,6 +260,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-27T19:15:26.145Z",
- "count": 36
+ "updated": "2026-12-28T13:42:12.924Z",
+ "count": 37
 }
