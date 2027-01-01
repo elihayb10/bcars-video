@@ -36,18 +36,18 @@
    "at": "2026-11-02T17:30:12.574Z"
   },
   "8321480": {
-   "sig": "617c7b81d062",
-   "file": "8321480-617c7b81d062.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/8321480-617c7b81d062.mp4",
+   "sig": "8cf83522c2e0",
+   "file": "8321480-8cf83522c2e0.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/8321480-8cf83522c2e0.mp4",
    "name": "קרייזלר דודג ראם 2017",
-   "at": "2026-12-28T13:41:45.159Z"
+   "at": "2027-01-01T13:15:41.490Z"
   },
   "9229832": {
-   "sig": "ba1f43af74a9",
-   "file": "9229832-ba1f43af74a9.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9229832-ba1f43af74a9.mp4",
+   "sig": "b2769877face",
+   "file": "9229832-b2769877face.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/9229832-b2769877face.mp4",
    "name": "שברולט טראקס 2015",
-   "at": "2026-12-03T04:16:52.782Z"
+   "at": "2027-01-01T13:18:08.000Z"
   },
   "11434905": {
    "sig": "c9fd0864f707",
@@ -62,6 +62,20 @@
    "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/13455902-5f7b86146220.mp4",
    "name": "סיאט ארונה 2020",
    "at": "2026-12-23T11:49:14.936Z"
+  },
+  "14991905": {
+   "sig": "5675c920af1d",
+   "file": "14991905-5675c920af1d.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14991905-5675c920af1d.mp4",
+   "name": "טויוטה יאריס קרוס 2027",
+   "at": "2027-01-01T13:08:43.062Z"
+  },
+  "14998105": {
+   "sig": "32c569b0a279",
+   "file": "14998105-32c569b0a279.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/14998105-32c569b0a279.mp4",
+   "name": "טויוטה יאריס קרוס 2027",
+   "at": "2027-01-01T13:10:53.381Z"
   },
   "18182703": {
    "sig": "b62abb5d9723",
@@ -127,18 +141,18 @@
    "at": "2026-11-25T14:53:07.860Z"
   },
   "33415902": {
-   "sig": "b2e3b34ff051",
-   "file": "33415902-b2e3b34ff051.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/33415902-b2e3b34ff051.mp4",
+   "sig": "96aeb9d9922b",
+   "file": "33415902-96aeb9d9922b.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/33415902-96aeb9d9922b.mp4",
    "name": "סוזוקי בלנו 2020",
-   "at": "2026-11-16T13:07:33.719Z"
+   "at": "2027-01-01T13:20:26.912Z"
   },
   "34515202": {
-   "sig": "703209cf72fa",
-   "file": "34515202-703209cf72fa.mp4",
-   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/34515202-703209cf72fa.mp4",
+   "sig": "1ae23342ea11",
+   "file": "34515202-1ae23342ea11.mp4",
+   "url": "https://github.com/elihayb10/bcars-video/releases/download/videos-sale/34515202-1ae23342ea11.mp4",
    "name": "הונדה ג׳אז 2020",
-   "at": "2026-12-28T13:39:39.681Z"
+   "at": "2027-01-01T13:13:15.690Z"
   },
   "48096201": {
    "sig": "14f140beb93a",
@@ -274,6 +288,6 @@
    "at": "2026-10-30T14:07:26.793Z"
   }
  },
- "updated": "2026-12-31T21:00:43.536Z",
- "count": 39
+ "updated": "2027-01-01T13:21:15.240Z",
+ "count": 41
 }
